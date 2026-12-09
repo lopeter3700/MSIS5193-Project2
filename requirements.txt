@@ -1,0 +1,5 @@
+streamlit>=1.42.0,<2
+groq
+pypdf
+python-docx
+beautifulsoup4
