@@ -531,4 +531,4 @@ st.caption(
 st.caption(
     "MSIS 5193 | Project 2")
         except Exception as e:
-            st.error(f"An error occurred: {e}")
+          
